@@ -1,0 +1,68 @@
+/* style.css - Perfect heart version 💖 */
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  color: #4a0000;
+}
+
+/* 💗 HEART SHAPE */
+.heart {
+  position: relative;
+  width: 100px;
+  height: 90px;
+  background-color: #ff4b5c;
+  transform: rotate(-45deg);
+  animation: heartbeat 1s infinite;
+  margin-bottom: 40px;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 90px;
+  background-color: #ff4b5c;
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -50px;
+  left: 0;
+}
+
+.heart::after {
+  left: 50px;
+  top: 0;
+}
+
+/* 💓 HEARTBEAT EFFECT */
+@keyframes heartbeat {
+  0%, 100% {
+    transform: scale(1) rotate(-45deg);
+  }
+  50% {
+    transform: scale(1.2) rotate(-45deg);
+  }
+}
+
+/* 💌 MESSAGE BOX */
+#message {
+  max-width: 700px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  background: rgba(255, 255, 255, 0.4);
+  padding: 20px 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(6px);
+  white-space: pre-wrap;
+}
